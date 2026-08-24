@@ -1,0 +1,14 @@
+{
+  "name": "dotgit-parser",
+  "version": "1.0.0",
+  "description": "(dot)git parser for nodejs | made for vpsik.pl",
+  "keywords": ["git", "parser", "repository", "metadata"],
+  "license": "MIT",
+  "author": "lipa.run",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "check": "node --check index.js",
+    "test": "npm run check"
+  }
+}
